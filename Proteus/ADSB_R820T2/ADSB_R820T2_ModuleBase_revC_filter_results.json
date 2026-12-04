@@ -1,0 +1,100 @@
+{
+  "model": "linear three-real-pole envelope filter; ideal AD8310 output driver; no RF/IF/noise/log-detector/transistor simulation",
+  "nominal": {
+    "fc_MHz": 1.8906422615812122,
+    "attenuation_5MHz_dB": 12.319005418867876,
+    "attenuation_10MHz_dB": 24.78637651954598,
+    "rise_10_90_ns": 181.6458483281024,
+    "peak_500ns": 0.9986254826479338,
+    "residual_after_500ns_gap": 0.0013954467924712777,
+    "widths": {
+      "0.2": {
+        "rise_ns": 58.76580984238745,
+        "width_ns": 616.6589620422257
+      },
+      "0.5": {
+        "rise_ns": 105.46208193181434,
+        "width_ns": 499.9544716048865
+      },
+      "0.8": {
+        "rise_ns": 175.4562523886324,
+        "width_ns": 383.2222363090398
+      }
+    },
+    "taus_ns": [
+      20.585726508001944,
+      37.8,
+      63.58177349199806
+    ]
+  },
+  "revB_reference": {
+    "fc_MHz": 2.2008939455308765,
+    "attenuation_5MHz_dB": 7.8994596968089255,
+    "attenuation_10MHz_dB": 13.368916112291378,
+    "rise_10_90_ns": 158.85945852520615,
+    "peak_500ns": 0.9989939561005388,
+    "residual_after_500ns_gap": 0.0010050457460889506,
+    "widths": {
+      "0.2": {
+        "rise_ns": 17.138337599249216,
+        "width_ns": 600.1572713837425
+      },
+      "0.5": {
+        "rise_ns": 51.11960104826556,
+        "width_ns": 499.928190383396
+      },
+      "0.8": {
+        "rise_ns": 117.36742076492722,
+        "width_ns": 399.6991258225545
+      }
+    },
+    "taus_ns": [
+      72.30000000000001,
+      0.9980000000000001
+    ]
+  },
+  "dc_gain": 0.5,
+  "OFLT_corner_Hz": 60630.45451119823,
+  "sensitivity_1000_uniform_cases_seed_1090": {
+    "fc_MHz": [
+      1.741445807403336,
+      2.0061573096751273
+    ],
+    "attenuation_10MHz_dB": [
+      23.625191815096308,
+      26.21887918887827
+    ],
+    "rise_10_90_ns": [
+      171.16592431307294,
+      197.33589071811176
+    ],
+    "peak_500ns": [
+      0.9972743580564519,
+      0.9991848614156762
+    ],
+    "DC_gain": [
+      0.4952452592336817,
+      0.5049375848812774
+    ]
+  },
+  "assumptions": {
+    "R4_R5_R18": "1%",
+    "C13": "10 pF +/- 0.5 pF",
+    "C32_C33": "5%",
+    "BFIN_board_pF": [
+      0,
+      1
+    ],
+    "ENV_DIV_board_pF": [
+      1,
+      4
+    ],
+    "CMP_SIG_input_plus_board_pF": [
+      2,
+      8
+    ],
+    "internal_AD8310_R_C": "fixed 3 kohm and 2.1 pF; their manufacturing/temperature variation is NOT included",
+    "input_pulse": "ideal positive 500 ns envelope increment over fixed baseline; normalized to final DC gain",
+    "threshold": "ideal, no comparator offset/hysteresis or delay"
+  }
+}

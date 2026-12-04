@@ -1,0 +1,798 @@
+{
+  "revision": "C",
+  "status": "prototype - hardware validation required",
+  "host": "ModuleBase_26_09_10_03",
+  "power": "5 V confirmed by user",
+  "parts": {
+    "C1": {
+      "value": "10 nF / RF",
+      "nodes": [
+        "RF_SAW",
+        "RF_AC"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "C2": {
+      "value": "330 pF / C0G",
+      "nodes": [
+        "RF_AC",
+        "RF_MATCH"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "L1": {
+      "value": "8.2 nH / RF",
+      "nodes": [
+        "RF_MATCH",
+        "RF_IN"
+      ],
+      "kind": "L",
+      "sheet": 2
+    },
+    "L2": {
+      "value": "150 nH / RF",
+      "nodes": [
+        "TF1P",
+        "TF1N"
+      ],
+      "kind": "L",
+      "sheet": 2
+    },
+    "L3": {
+      "value": "150 nH / RF",
+      "nodes": [
+        "TF2P",
+        "TF2N"
+      ],
+      "kind": "L",
+      "sheet": 2
+    },
+    "C3": {
+      "value": "1 µF",
+      "nodes": [
+        "DET1",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "C4": {
+      "value": "100 nF",
+      "nodes": [
+        "DET2",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "C5": {
+      "value": "100 nF",
+      "nodes": [
+        "VDD_PLL",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "C6": {
+      "value": "330 pF",
+      "nodes": [
+        "CP",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "R1": {
+      "value": "1.8 kΩ",
+      "nodes": [
+        "CP",
+        "CP_FILT"
+      ],
+      "kind": "R",
+      "sheet": 2
+    },
+    "C7": {
+      "value": "6.8 nF",
+      "nodes": [
+        "CP_FILT",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "C8": {
+      "value": "100 nF",
+      "nodes": [
+        "IF_AGC",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "Y1": {
+      "value": "28.8 MHz, CL=16 pF",
+      "nodes": [
+        "XTAL_I",
+        "XTAL_O"
+      ],
+      "kind": "Y",
+      "sheet": 2
+    },
+    "C9": {
+      "value": "27 pF*",
+      "nodes": [
+        "XTAL_I",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "C10": {
+      "value": "27 pF*",
+      "nodes": [
+        "XTAL_O",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 2
+    },
+    "R2": {
+      "value": "220 Ω",
+      "nodes": [
+        "IF_P",
+        "IFP_R"
+      ],
+      "kind": "R",
+      "sheet": 3
+    },
+    "C11": {
+      "value": "10 nF",
+      "nodes": [
+        "IFP_R",
+        "INHI"
+      ],
+      "kind": "C",
+      "sheet": 3
+    },
+    "R3": {
+      "value": "220 Ω",
+      "nodes": [
+        "IF_N",
+        "IFN_R"
+      ],
+      "kind": "R",
+      "sheet": 3
+    },
+    "C12": {
+      "value": "10 nF",
+      "nodes": [
+        "IFN_R",
+        "INLO"
+      ],
+      "kind": "C",
+      "sheet": 3
+    },
+    "C13": {
+      "value": "10 pF / C0G",
+      "nodes": [
+        "BFIN",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 3
+    },
+    "C34": {
+      "value": "1 nF / C0G",
+      "nodes": [
+        "OFLT",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 3
+    },
+    "R7": {
+      "value": "4.7 Ω",
+      "nodes": [
+        "+3V3_A",
+        "+3V3_DET"
+      ],
+      "kind": "R",
+      "sheet": 3
+    },
+    "C15": {
+      "value": "100 nF",
+      "nodes": [
+        "+3V3_DET",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 3
+    },
+    "C16": {
+      "value": "1 µF",
+      "nodes": [
+        "+3V3_DET",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 3
+    },
+    "R4": {
+      "value": "499 Ω / 1%",
+      "nodes": [
+        "DET_OUT",
+        "ENV_DIV"
+      ],
+      "kind": "R",
+      "sheet": 4
+    },
+    "R5": {
+      "value": "499 Ω / 1%",
+      "nodes": [
+        "ENV_DIV",
+        "GND"
+      ],
+      "kind": "R",
+      "sheet": 4
+    },
+    "C32": {
+      "value": "120 pF / 5%",
+      "nodes": [
+        "ENV_DIV",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 4
+    },
+    "R18": {
+      "value": "1.00 kΩ / 1%",
+      "nodes": [
+        "ENV_DIV",
+        "CMP_SIG"
+      ],
+      "kind": "R",
+      "sheet": 4
+    },
+    "C33": {
+      "value": "39 pF / 5%",
+      "nodes": [
+        "CMP_SIG",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 4
+    },
+    "C17": {
+      "value": "100 nF",
+      "nodes": [
+        "+3V3_A",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 4
+    },
+    "R6": {
+      "value": "33 Ω",
+      "nodes": [
+        "CMP_OUT",
+        "PULSE_OUT"
+      ],
+      "kind": "R",
+      "sheet": 4
+    },
+    "C14": {
+      "value": "DNP / 22 pF",
+      "nodes": [
+        "PULSE_OUT",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 4
+    },
+    "R8": {
+      "value": "10 kΩ",
+      "nodes": [
+        "PWM_HOST",
+        "PWM_F1"
+      ],
+      "kind": "R",
+      "sheet": 5
+    },
+    "C18": {
+      "value": "100 nF",
+      "nodes": [
+        "PWM_F1",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 5
+    },
+    "R9": {
+      "value": "10 kΩ",
+      "nodes": [
+        "PWM_F1",
+        "PWM_F2"
+      ],
+      "kind": "R",
+      "sheet": 5
+    },
+    "C19": {
+      "value": "100 nF",
+      "nodes": [
+        "PWM_F2",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 5
+    },
+    "R10": {
+      "value": "510 Ω / 1%",
+      "nodes": [
+        "THR_RAW",
+        "THR_FB"
+      ],
+      "kind": "R",
+      "sheet": 5
+    },
+    "R11": {
+      "value": "1.00 kΩ / 1%",
+      "nodes": [
+        "THR_FB",
+        "GND"
+      ],
+      "kind": "R",
+      "sheet": 5
+    },
+    "R12": {
+      "value": "499 Ω / 1%",
+      "nodes": [
+        "THR_RAW",
+        "THR_DIV"
+      ],
+      "kind": "R",
+      "sheet": 5
+    },
+    "R13": {
+      "value": "499 Ω / 1%",
+      "nodes": [
+        "THR_DIV",
+        "GND"
+      ],
+      "kind": "R",
+      "sheet": 5
+    },
+    "C20": {
+      "value": "100 nF",
+      "nodes": [
+        "+3V3_A",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 5
+    },
+    "R14": {
+      "value": "10 kΩ",
+      "nodes": [
+        "DET_OUT",
+        "RSSI_HOST"
+      ],
+      "kind": "R",
+      "sheet": 5
+    },
+    "C21": {
+      "value": "1 nF",
+      "nodes": [
+        "RSSI_HOST",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 5
+    },
+    "R19": {
+      "value": "1.00 kΩ / 1%",
+      "nodes": [
+        "THR_DIV",
+        "CMP_THR"
+      ],
+      "kind": "R",
+      "sheet": 5
+    },
+    "C35": {
+      "value": "10 nF",
+      "nodes": [
+        "CMP_THR",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 5
+    },
+    "C22": {
+      "value": "1 µF / 10 V",
+      "nodes": [
+        "+5V_IN",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "C23": {
+      "value": "10 µF",
+      "nodes": [
+        "+3V3_RF",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "C24": {
+      "value": "100 nF",
+      "nodes": [
+        "+3V3_RF",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "C25": {
+      "value": "1 µF / 10 V",
+      "nodes": [
+        "+5V_IN",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "C26": {
+      "value": "10 µF",
+      "nodes": [
+        "+3V3_A",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "C27": {
+      "value": "100 nF",
+      "nodes": [
+        "+3V3_A",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "C28": {
+      "value": "100 nF",
+      "nodes": [
+        "+3V3_RF",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "C29": {
+      "value": "100 nF",
+      "nodes": [
+        "+3V3_RF",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "C30": {
+      "value": "100 nF",
+      "nodes": [
+        "+3V3_RF",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "R15": {
+      "value": "10 Ω",
+      "nodes": [
+        "+3V3_RF",
+        "VCC23"
+      ],
+      "kind": "R",
+      "sheet": 6
+    },
+    "C31": {
+      "value": "100 nF",
+      "nodes": [
+        "VCC23",
+        "GND"
+      ],
+      "kind": "C",
+      "sheet": 6
+    },
+    "R16": {
+      "value": "33 Ω",
+      "nodes": [
+        "SDA_HOST",
+        "TUN_SDA"
+      ],
+      "kind": "R",
+      "sheet": 6
+    },
+    "R17": {
+      "value": "33 Ω",
+      "nodes": [
+        "SCL_HOST",
+        "TUN_SCL"
+      ],
+      "kind": "R",
+      "sheet": 6
+    }
+  },
+  "pins": {
+    "J2": {
+      "1": {
+        "name": "+5V_IN",
+        "net": "+5V_IN"
+      },
+      "2": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "3": {
+        "name": "SDA_HOST",
+        "net": "SDA_HOST"
+      },
+      "4": {
+        "name": "SCL_HOST",
+        "net": "SCL_HOST"
+      },
+      "5": {
+        "name": "PULSE_OUT",
+        "net": "PULSE_OUT"
+      },
+      "6": {
+        "name": "RSSI_HOST",
+        "net": "RSSI_HOST"
+      },
+      "7": {
+        "name": "PWM_HOST",
+        "net": "PWM_HOST"
+      }
+    },
+    "U1": {
+      "24": {
+        "name": "RF_IN",
+        "net": "RF_IN"
+      },
+      "6": {
+        "name": "SCL",
+        "net": "TUN_SCL"
+      },
+      "7": {
+        "name": "SDA",
+        "net": "TUN_SDA"
+      },
+      "8": {
+        "name": "XTAL_I",
+        "net": "XTAL_I"
+      },
+      "9": {
+        "name": "XTAL_O",
+        "net": "XTAL_O"
+      },
+      "4": {
+        "name": "DET1",
+        "net": "DET1"
+      },
+      "5": {
+        "name": "DET2",
+        "net": "DET2"
+      },
+      "15": {
+        "name": "CP",
+        "net": "CP"
+      },
+      "14": {
+        "name": "IF_AGC",
+        "net": "IF_AGC"
+      },
+      "1": {
+        "name": "NC",
+        "net": "NC"
+      },
+      "3": {
+        "name": "LT",
+        "net": "NC"
+      },
+      "10": {
+        "name": "CLK_OUT",
+        "net": "NC"
+      },
+      "13": {
+        "name": "IF_P",
+        "net": "IF_P"
+      },
+      "12": {
+        "name": "IF_N",
+        "net": "IF_N"
+      },
+      "22": {
+        "name": "TF1P",
+        "net": "TF1P"
+      },
+      "21": {
+        "name": "TF1N",
+        "net": "TF1N"
+      },
+      "20": {
+        "name": "TF2P",
+        "net": "TF2P"
+      },
+      "19": {
+        "name": "TF2N",
+        "net": "TF2N"
+      },
+      "2,11,18": {
+        "name": "VCC",
+        "net": "+3V3_RF"
+      },
+      "23": {
+        "name": "VCC",
+        "net": "VCC23"
+      },
+      "17": {
+        "name": "VDD_PLL",
+        "net": "VDD_PLL"
+      },
+      "16,EP": {
+        "name": "GND",
+        "net": "GND"
+      }
+    },
+    "U7": {
+      "2": {
+        "name": "IN (B)",
+        "net": "RF_J1"
+      },
+      "1,3,4,6": {
+        "name": "GND (A,C,D,F)",
+        "net": "GND"
+      },
+      "5": {
+        "name": "OUT (E)",
+        "net": "RF_SAW"
+      }
+    },
+    "J1": {
+      "1": {
+        "name": "CENTER",
+        "net": "RF_J1"
+      },
+      "2": {
+        "name": "SHELL",
+        "net": "GND"
+      }
+    },
+    "U2": {
+      "8": {
+        "name": "INHI",
+        "net": "INHI"
+      },
+      "1": {
+        "name": "INLO",
+        "net": "INLO"
+      },
+      "3": {
+        "name": "OFLT",
+        "net": "OFLT"
+      },
+      "2": {
+        "name": "COMM",
+        "net": "GND"
+      },
+      "4": {
+        "name": "VOUT",
+        "net": "DET_OUT"
+      },
+      "6": {
+        "name": "BFIN",
+        "net": "BFIN"
+      },
+      "5": {
+        "name": "VPOS",
+        "net": "+3V3_DET"
+      },
+      "7": {
+        "name": "ENBL",
+        "net": "+3V3_DET"
+      }
+    },
+    "U4": {
+      "3": {
+        "name": "+IN",
+        "net": "CMP_SIG"
+      },
+      "4": {
+        "name": "-IN",
+        "net": "CMP_THR"
+      },
+      "2": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "1": {
+        "name": "OUT",
+        "net": "CMP_OUT"
+      },
+      "5": {
+        "name": "VCC",
+        "net": "+3V3_A"
+      }
+    },
+    "U3": {
+      "3": {
+        "name": "+IN",
+        "net": "PWM_F2"
+      },
+      "4": {
+        "name": "-IN",
+        "net": "THR_FB"
+      },
+      "2": {
+        "name": "V-",
+        "net": "GND"
+      },
+      "1": {
+        "name": "OUT",
+        "net": "THR_RAW"
+      },
+      "5": {
+        "name": "V+",
+        "net": "+3V3_A"
+      }
+    },
+    "U5": {
+      "1": {
+        "name": "IN",
+        "net": "+5V_IN"
+      },
+      "3": {
+        "name": "EN",
+        "net": "+5V_IN"
+      },
+      "2": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "5": {
+        "name": "OUT",
+        "net": "+3V3_RF"
+      },
+      "4": {
+        "name": "NC",
+        "net": "NC"
+      }
+    },
+    "U6": {
+      "1": {
+        "name": "IN",
+        "net": "+5V_IN"
+      },
+      "3": {
+        "name": "EN",
+        "net": "+5V_IN"
+      },
+      "2": {
+        "name": "GND",
+        "net": "GND"
+      },
+      "5": {
+        "name": "OUT",
+        "net": "+3V3_A"
+      },
+      "4": {
+        "name": "NC",
+        "net": "NC"
+      }
+    }
+  }
+}

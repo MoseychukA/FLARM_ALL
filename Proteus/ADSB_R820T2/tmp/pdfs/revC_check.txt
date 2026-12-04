@@ -1,0 +1,4 @@
+Independent RC pulse integration max error 1.99e-10 V for unit input.
+Complex nodal AC matches analytical transfer.
+58 passive references; named nets have no singletons.
+Not hardware simulation or CAD ERC.

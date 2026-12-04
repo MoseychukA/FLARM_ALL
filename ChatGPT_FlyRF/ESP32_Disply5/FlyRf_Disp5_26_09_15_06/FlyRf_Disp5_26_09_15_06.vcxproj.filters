@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="FlyRf_Disp5_26_09_15_06.ino" />
+    <ClCompile Include="BacklightControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="BacklightControl.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Bluetooth.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Bluetooth.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="build_opt.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Container.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Container.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DeviceInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DeviceInfo.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DisplayRemote.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="DisplayRemote.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EEPROMRF.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EEPROMRF.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ESP32RF.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ESP32RF.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GL050001C0_40_Display.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GL050001C0_40_Display.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HardwareConfig.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Log.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Log.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OtaRollback.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OtaRollback.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PowerControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="PowerControl.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ProjectHardware.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RS485Display.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="RS485Display.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SmoothPowerOffFonts.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SmoothRuntimeFonts.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="SmoothStartupFonts.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="System.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="System.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TrafficDB.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TrafficTypes.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WebRF.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WebRF.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WiFiRF.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="WiFiRF.h">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="__vm\.FlyRf_Disp5_26_09_15_06.vsarduino.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

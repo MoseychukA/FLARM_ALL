@@ -6,7 +6,6 @@
 /FlyRF_Decima
 /ARHIV/FlyRF_Decima/1 SoftRF_исходник
 /SDR/USB_HOST/STM32_bootloader/STM32Cube_FW_F4_V1.25.1
-<<<<<<< HEAD
 /SDR/USB_HOST/32F746GDISCOVERY
 /SDR/USB_HOST/Arduino_examples
 /SDR/USB_HOST/Arduino_STM32F407VET6_23_12_01_00
@@ -14,9 +13,7 @@
 /SDR/USB_HOST/Arduino_STM32F407VET6_23_12_01_02
 /SDR/USB_HOST/Arduino_STM32F407VET6_23_12_01_03
 /SDR
-=======
 /MAIN/FlyRF_11_19_02
->>>>>>> 3bf9f5a2ff510dec5f57fe2e1d640fc43556bc2e
 /SoftRF
 /MAIN_NEW/FlyRF_24_02_21_03
 /MAIN_NEW/FlyRF_24_02_22_01
@@ -107,3 +104,7 @@ FlyRf24_10_02_01
 /NEW_DOUBLE/JC3248W535EN
 NEW_DOUBLE/Soft/RP2040_TWO1/DOC/adsbee-main (1).zip
 /Base_Lan_ESP32/Source/NDP48-DevPack-ENU.exe
+
+# Local Visual Studio and Visual Micro caches
+.vs/
+__vm/

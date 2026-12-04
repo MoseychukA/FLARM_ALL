@@ -1,0 +1,8 @@
+{
+  "pages": 7,
+  "terminals": 438,
+  "wire_segments": 270,
+  "passive_parts": 104,
+  "errors": [],
+  "scope": "Endpoint connectivity, physical-pin uniqueness and cross-net terminal/T-junction checks. Not a full CAD ERC, layout validation, or hardware test."
+}

@@ -1,0 +1,9 @@
+D:\1\ GIT\ FLARM_ALL\ChatGPT_FlyRF\ESP32_Base\FlyRf_Base_26_10_01_00\build\libraries\arduino-basicmac\aes\other.c.o: \
+ D:\1\ GIT\ FLARM_ALL\ChatGPT_FlyRF\ESP32_Base\FlyRf_Base_26_10_01_00\libraries\arduino-basicmac\src\aes\other.c \
+ D:/1\ GIT\ FLARM_ALL/ChatGPT_FlyRF/ESP32_Base/FlyRf_Base_26_10_01_00/libraries/arduino-basicmac/src/lmic/aes.h \
+ D:/1\ GIT\ FLARM_ALL/ChatGPT_FlyRF/ESP32_Base/FlyRf_Base_26_10_01_00/libraries/arduino-basicmac/src/lmic/oslmic.h \
+ D:/1\ GIT\ FLARM_ALL/ChatGPT_FlyRF/ESP32_Base/FlyRf_Base_26_10_01_00/libraries/arduino-basicmac/src/lmic/board.h \
+ D:/1\ GIT\ FLARM_ALL/ChatGPT_FlyRF/ESP32_Base/FlyRf_Base_26_10_01_00/libraries/arduino-basicmac/src/hal/target-config.h \
+ D:\arduino-1.8.9\portable\packages\esp32\hardware\esp32\3.3.10\cores\esp32/pgmspace.h \
+ D:/1\ GIT\ FLARM_ALL/ChatGPT_FlyRF/ESP32_Base/FlyRf_Base_26_10_01_00/libraries/arduino-basicmac/src/lmic/hal.h \
+ D:/1\ GIT\ FLARM_ALL/ChatGPT_FlyRF/ESP32_Base/FlyRf_Base_26_10_01_00/libraries/arduino-basicmac/src/lmic/debug.h

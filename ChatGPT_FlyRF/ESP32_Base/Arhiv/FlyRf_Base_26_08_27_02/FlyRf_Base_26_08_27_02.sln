@@ -1,0 +1,35 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.37027.11
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FlyRf_Base_26_08_27_02", "FlyRf_Base_26_08_27_02.vcxproj", "{B2F31605-1EE2-4197-806A-C8B49D13328D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM = Debug|ARM
+		Debug|ARM64 = Debug|ARM64
+		Release|ARM = Release|ARM
+		Release|ARM64 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Debug|ARM.ActiveCfg = Debug|ARM
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Debug|ARM.Build.0 = Debug|ARM
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Debug|ARM.Deploy.0 = Debug|ARM
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Debug|ARM64.Build.0 = Debug|ARM64
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Release|ARM.ActiveCfg = Release|ARM
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Release|ARM.Build.0 = Release|ARM
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Release|ARM.Deploy.0 = Release|ARM
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Release|ARM64.ActiveCfg = Release|ARM64
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Release|ARM64.Build.0 = Release|ARM64
+		{B2F31605-1EE2-4197-806A-C8B49D13328D}.Release|ARM64.Deploy.0 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AAA9408E-589D-4270-9558-C010C8EADD57}
+	EndGlobalSection
+EndGlobal
