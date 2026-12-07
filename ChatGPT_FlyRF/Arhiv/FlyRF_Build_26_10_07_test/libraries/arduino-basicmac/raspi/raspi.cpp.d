@@ -1,0 +1,2 @@
+D:\New\ project\FlyRF_Build_26_10_07_test\libraries\arduino-basicmac\raspi\raspi.cpp.o: \
+ D:\1\ GIT\ FLARM_ALL\ChatGPT_FlyRF\ESP32_Base\FlyRf_Base_26_10_07_00\libraries\arduino-basicmac\src\raspi\raspi.cpp
